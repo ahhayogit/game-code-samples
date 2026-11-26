@@ -11,7 +11,7 @@ partly in Turkish (my working language).
 
 How these were written: I am the only programmer on both games. Since 2025 I work with AI coding agents
 (Claude Code) every day: I design the systems, set the rules, review and test every change, and the agent writes much
-of the code under that direction. I can walk through any file here line by line.
+of the code under that direction. I can explain the design of every system here and why it works the way it does.
 
 ## OUTPOSTERS — networking (no third-party netcode)
 
