@@ -3,7 +3,7 @@ using UnityEngine;
 namespace Outposters.Online.Net
 {
     /// <summary>
-    /// W2a — elle binary yazıcı (CLAUDE.md mesaj katmanı). Büyüyen byte buffer; alloc'u azaltmak için
+    /// W2a — elle binary yazıcı (mesaj katmanı). Büyüyen byte buffer; alloc'u azaltmak için
     /// yeniden kullanılabilir (<see cref="Reset"/>). Write/Read sırası NetReader ile BİREBİR aynı olmalı.
     /// Quantization: pozisyon → half (eksen başına 2B), rotasyon → smallest-three (4B).
     /// </summary>

@@ -4,7 +4,7 @@ using Steamworks.Data;
 namespace Outposters.Online.Net
 {
     /// <summary>
-    /// W2a — GAMEPLAY transport'u (CLAUDE.md: Steam P2P, 2 kanal). Kanal 0 = Event (reliable, sıralı):
+    /// W2a — GAMEPLAY transport'u (Steam P2P, 2 kanal). Kanal 0 = Event (reliable, sıralı):
     /// oturum + discrete olaylar. Kanal 1 = State (unreliable): PlayerState + snapshot — kaybolan paket
     /// dert değil, yenisi geliyor. Davet trafiği ayrı kanalda (SteamP2PTransport, kanal 7) — izole.
     ///

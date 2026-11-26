@@ -1,7 +1,7 @@
 namespace Outposters.Online.Net
 {
     /// <summary>
-    /// W2a — mesaj tipleri (paketin İLK byte'ı). CLAUDE.md: aralıklı, C2H/H2C yön etiketli.
+    /// W2a — mesaj tipleri (paketin İLK byte'ı). Aralıklı, C2H/H2C yön etiketli.
     /// Aralıklar: 1-19 oturum · 20-39 oyuncu durumu · 40-59 combat · 60-79 run/wave/ekonomi ·
     /// 80-99 yakın dövüş · 102 tüketim (NetItemBridge) · 103-129 boss dövüşleri (103-109 Matriark · 110-117 Mrs. Fabulous ·
     /// 118-123 Crossing Guard · 124-129 Doorman) · 130-134 yetenek otorite/relay (2026-10-05) · 135-141 upgrade senkronu (2026-10-06) · 142-145 mermi sistemi · 146-147 laptop/kart temposu (2026-10-06) · 148-151 zombi kimliği/şampiyon (Paket 2) · 152-155 kalıntı/Leşçi (Paket 4) ·

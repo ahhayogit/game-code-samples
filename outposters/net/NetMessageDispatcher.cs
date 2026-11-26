@@ -4,7 +4,7 @@ using UnityEngine;
 namespace Outposters.Online.Net
 {
     /// <summary>
-    /// W2a — mesaj tipi → handler yönlendirici (CLAUDE.md event yolu). Gönderen, dinleyeni bilmez:
+    /// W2a — mesaj tipi → handler yönlendirici (event yolu). Gönderen, dinleyeni bilmez:
     /// sistemler kendi mesaj tiplerine <see cref="Register"/> olur (Sandbox köprüleri dahil — asmdef yönü
     /// Sandbox→Online olduğu için oyun tarafı buraya erişebilir, tersi yok).
     /// Handler imzası: (senderSteamId, reader). Reader paketin tip byte'ından SONRASINA konumludur.
